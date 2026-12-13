@@ -26,14 +26,6 @@ and provides many of the improvements available in Logback while fixing some inh
 ![CodeQL](https://github.com/apache/logging-log4j2/actions/workflows/codeql-analysis.yml/badge.svg)
 ![Libraries.io dependency status for GitHub repo](https://img.shields.io/librariesio/github/apache/logging-log4j2)
 
-Support Zufar Sunagatov's work on this fork.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
-
 ## Pull Requests on Github
 
 By sending a pull request you grant the Apache Software Foundation sufficient rights to use and release the submitted
@@ -125,16 +117,3 @@ See [the detailed build instructions](BUILDING.md) on how to build to the projec
 
 We love contributions!
 Take a look at [our contributing page](CONTRIBUTING.md).
-
----
-
-## ☕ Support my work on this fork
-
-Contributions through this button support Zufar Sunagatov's work on this fork.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
-
