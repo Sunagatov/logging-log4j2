@@ -20,23 +20,23 @@
 Apache Log4j 2 is an upgrade to Log4j that provides significant improvements over its predecessor, Log4j 1.x,
 and provides many of the improvements available in Logback while fixing some inherent problems in Logback's architecture.
 
-[![Maven Central](https://img.shields.io/maven-central/v/org.apache.logging.log4j/log4j-api.svg)](https://search.maven.org/artifact/org.apache.logging.log4j/log4j-api)
-[![build (2.x)](https://img.shields.io/github/actions/workflow/status/apache/logging-log4j2/build.yml?branch=2.x&label=build%20%282.x%29)](https://github.com/apache/logging-log4j2/actions/workflows/build.yml)
-[![build (3.x)](https://img.shields.io/github/actions/workflow/status/apache/logging-log4j2/build.yml?branch=main&label=build%20%283.x%29)](https://github.com/apache/logging-log4j2/actions/workflows/build.yml)
-![CodeQL](https://github.com/apache/logging-log4j2/actions/workflows/codeql-analysis.yml/badge.svg)
-![Libraries.io dependency status for GitHub repo](https://img.shields.io/librariesio/github/apache/logging-log4j2)
+[![Maven Central](https://img.shields.io/maven-central/v/org.apache.logging.log4j/log4j-api.svg)](https://central.sonatype.com/artifact/org.apache.logging.log4j/log4j-api)
+[Upstream workflows](https://github.com/apache/logging-log4j2/actions) · [Upstream releases](https://logging.apache.org/log4j/2.x/download.html)
 
-## Pull Requests on Github
+This checkout is a fork. For current releases, documentation and contribution
+guidance, see [Apache Log4j](https://github.com/apache/logging-log4j2).
+
+## Pull Requests on GitHub
 
 By sending a pull request you grant the Apache Software Foundation sufficient rights to use and release the submitted
 work under the Apache license. You grant the same rights (copyright license, patent license, etc.) to the
 Apache Software Foundation as if you have signed a Contributor License Agreement. For contributions that are
-judged to be non-trivial, you will be asked to actually signing a Contributor License Agreement.
+judged to be non-trivial, you will be asked to sign a Contributor License Agreement.
 
 ## Usage
 
-Users should refer to [Maven, Ivy, Gradle, and SBT Artifacts](http://logging.apache.org/log4j/2.x/maven-artifacts.html)
-on the Log4j website for instructions on how to include Log4j into their project using their chosen build tool.
+See the [installation guide](https://logging.apache.org/log4j/2.x/manual/installation.html)
+to select the appropriate dependencies for your application.
 
 Basic usage of the `Logger` API:
 
@@ -82,26 +82,23 @@ And an example `log4j2.xml` configuration file:
 
 ## Documentation
 
-The Log4j 2 User's Guide is available [here](https://logging.apache.org/log4j/2.x/manual/index.html) or as a downloadable
-[PDF](https://logging.apache.org/log4j/2.x/log4j-users-guide.pdf).
+The [Log4j manual](https://logging.apache.org/log4j/2.x/manual/index.html) covers
+configuration, layouts, appenders and integration with other logging APIs.
 
 ## Requirements
 
-* Java 8 users should use 2.17.1 or greater.
-* Java 7 users should use 2.12.4.
-* Java 6 users should use 2.3.2.
-* Some features require optional dependencies; the documentation for these features specifies the dependencies.
+Check [the project build guide](BUILDING.md) for this source tree and the
+[installation guide](https://logging.apache.org/log4j/2.x/manual/installation.html)
+for the runtime requirements of your chosen release.
 
 ## License
 
-Apache Log4j 2 is distributed under the [Apache License, version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
+Apache Log4j 2 is distributed under the [Apache License, version 2.0](https://www.apache.org/licenses/LICENSE-2.0.html).
 
 ## Download
 
-[How to download Log4j](http://logging.apache.org/log4j/2.x/download.html),
-and [how to use it from Maven, Ivy and Gradle](http://logging.apache.org/log4j/2.x/maven-artifacts.html).
-You can access the latest development snapshot by using the Maven repository `https://repository.apache.org/snapshots`,
-see [Snapshot builds](https://logging.apache.org/log4j/2.x/maven-artifacts.html#Snapshot_builds).
+Use the [official download page](https://logging.apache.org/log4j/2.x/download.html)
+for release archives and verification information.
 
 ## Issue Tracking
 
@@ -111,7 +108,7 @@ Pull requests on GitHub are welcome, but please open a ticket in the issue track
 
 ## Building From Source
 
-See [the detailed build instructions](BUILDING.md) on how to build to the project and website from sources.
+See [the detailed build instructions](BUILDING.md) to build the project and website from source.
 
 ## Contributing
 

@@ -1,7 +1,7 @@
 This directory contains files to test the TLSSyslogAppender and its helpers classes. Please don't remove them.
 
 All certificates are signed with log4j2-cacert.pem, which is the root certificate (you can find help here to install it:
-http://askubuntu.com/questions/73287/how-do-i-install-a-root-certificate). The client.log4j2-keystore.jks contains the
+https://askubuntu.com/questions/73287/how-do-i-install-a-root-certificate). The client.log4j2-keystore.jks contains the
 client private key, the corresponding certificate (client.log4j2-crt.pem) and the root CA certificate 
 (log4j2-cacert.pem). The root CA certificate is also imported into the truststore.jks.
 
