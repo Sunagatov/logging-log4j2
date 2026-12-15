@@ -23,8 +23,25 @@ and provides many of the improvements available in Logback while fixing some inh
 [![Maven Central](https://img.shields.io/maven-central/v/org.apache.logging.log4j/log4j-api.svg)](https://central.sonatype.com/artifact/org.apache.logging.log4j/log4j-api)
 [Upstream workflows](https://github.com/apache/logging-log4j2/actions) · [Upstream releases](https://logging.apache.org/log4j/2.x/download.html)
 
-This checkout is a fork. For current releases, documentation and contribution
-guidance, see [Apache Log4j](https://github.com/apache/logging-log4j2).
+## 🍴 About this fork
+
+This is [Zufar Sunagatov’s fork](https://github.com/Sunagatov/logging-log4j2) of [Apache Log4j](https://github.com/apache/logging-log4j2). Use the [Apache issue tracker](https://github.com/apache/logging-log4j2/issues) for upstream reports and the [official downloads](https://logging.apache.org/log4j/2.x/download.html) for releases.
+
+### 🔍 Follow a log message
+
+Compare the [Logger API](log4j-api/src/main/java/org/apache/logging/log4j/Logger.java) that applications call with the [Core implementation](log4j-core/src/main/java/org/apache/logging/log4j/core/Logger.java). Then use the [build guide](BUILDING.md) to explore the modules locally.
+
+<div align="center">
+  <p><strong>☕ Support Zufar’s work on this personal fork</strong></p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+  <p><sub>Contributions through this button go to Zufar Sunagatov. Apache Software Foundation donations are separate.</sub></p>
+</div>
+
+---
 
 ## Pull Requests on GitHub
 
